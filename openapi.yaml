@@ -29,7 +29,7 @@ info:
     name: MIT
 
 servers:
-  - url: https://us-east-1.user-stats.sidiora.exchange
+  - url: https://user-stats.invalid
     description: Production
 
 tags:
